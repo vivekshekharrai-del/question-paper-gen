@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "session": {
+    "new": true,
+    "sessionId": "amzn1.echo-api.session.test",
+    "application": { "applicationId": "test" },
+    "user": { "userId": "test-user" }
+  },
+  "context": {
+    "System": {
+      "application": { "applicationId": "test" },
+      "user": { "userId": "test-user" },
+      "device": { "supportedInterfaces": {} }
+    }
+  },
+  "request": {
+    "type": "IntentRequest",
+    "requestId": "amzn1.echo-api.request.test",
+    "timestamp": "2026-06-04T17:00:00Z",
+    "locale": "en-IN",
+    "intent": {
+      "name": "PrintPaperIntent",
+      "confirmationStatus": "NONE",
+      "slots": {
+        "grade": { "name": "grade", "value": "3" },
+        "subject": { "name": "subject", "value": "math" },
+        "complexity": { "name": "complexity", "value": "medium" },
+        "testType": { "name": "testType", "value": "cognat" },
+        "count": { "name": "count", "value": "5" }
+      }
+    }
+  }
+}

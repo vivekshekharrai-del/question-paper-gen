@@ -1,0 +1,75 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "exam wizard",
+      "intents": [
+        {
+          "name": "PrintPaperIntent",
+          "slots": [
+            { "name": "grade", "type": "AMAZON.NUMBER" },
+            { "name": "subject", "type": "SubjectType" },
+            { "name": "complexity", "type": "ComplexityType" },
+            { "name": "testType", "type": "TestType" },
+            { "name": "count", "type": "AMAZON.NUMBER" }
+          ],
+          "samples": [
+            "print a grade {grade} {subject} paper",
+            "print a {complexity} grade {grade} {subject} paper",
+            "print a grade {grade} {complexity} {subject} paper",
+            "print a grade {grade} {subject} {testType} paper",
+            "print a {complexity} grade {grade} {subject} {testType} paper",
+            "print a grade {grade} {complexity} {subject} {testType} paper",
+            "print {count} {complexity} grade {grade} {subject} {testType} questions",
+            "print {count} grade {grade} {complexity} {subject} {testType} questions",
+            "print {count} grade {grade} {subject} questions",
+            "make a grade {grade} {subject} paper",
+            "generate a grade {grade} {subject} paper",
+            "create a {complexity} {subject} paper for grade {grade}",
+            "print a paper for grade {grade}",
+            "print a math paper",
+            "print a grade {grade} paper"
+          ]
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        }
+      ],
+      "types": [
+        {
+          "name": "SubjectType",
+          "values": [
+            { "id": "math", "name": { "value": "math", "synonyms": ["maths", "mathematics"] } },
+            { "id": "logic", "name": { "value": "logic", "synonyms": ["logical", "reasoning", "logical reasoning"] } },
+            { "id": "english", "name": { "value": "english", "synonyms": ["language", "english language"] } },
+            { "id": "science", "name": { "value": "science", "synonyms": ["general science"] } },
+            { "id": "gk", "name": { "value": "gk", "synonyms": ["general knowledge", "G K"] } }
+          ]
+        },
+        {
+          "name": "ComplexityType",
+          "values": [
+            { "id": "easy", "name": { "value": "easy", "synonyms": ["simple", "basic", "beginner"] } },
+            { "id": "medium", "name": { "value": "medium", "synonyms": ["normal", "moderate", "intermediate"] } },
+            { "id": "difficult", "name": { "value": "difficult", "synonyms": ["hard", "tough", "advanced", "challenging"] } }
+          ]
+        },
+        {
+          "name": "TestType",
+          "values": [
+            { "id": "cognat", "name": { "value": "cognat", "synonyms": ["cognitive", "cognat test"] } },
+            { "id": "olympiad", "name": { "value": "olympiad", "synonyms": ["olympiad test", "olympiad exam"] } }
+          ]
+        }
+      ]
+    }
+  }
+}
